@@ -1,0 +1,38 @@
+a{
+    font-family: Roboto, Calibri;
+    font-size: 18px;
+    font-weight: 800;
+    color: #1a1a1abb;
+    text-decoration: none;
+    text-align: center;
+
+}
+
+p{
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: medium;
+font-weight: 300;
+color: rgb(26, 26, 26);
+text-align: justify;
+text-indent: 30px;
+line-height: 20px;
+
+
+}
+
+img {
+    width: 500px; /* largura */
+    height: 300px; /* alutra */
+    object-fit: cover; /* fazer caber no tamanho desejado, cover preenche e contain poe uma borda branca*/
+    border-radius: 20px; /* borda arredondada*/
+    border: 3px solid #422004;
+}
+
+video {
+    width: 500px; /* largura */
+    height: 300px; /* alutra */
+    object-fit: cover; /* fazer caber no tamanho desejado, cover preenche e contain poe uma borda branca*/
+    border-radius: 20px; /* borda arredondada*/
+    border: 3px solid #422004;
+
+}
